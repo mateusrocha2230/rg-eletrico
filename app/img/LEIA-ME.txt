@@ -1,0 +1,2 @@
+Salve aqui a imagem do ajudante com o nome mascote.png.
+Se não houver o arquivo, o site mostra um desenho provisório no lugar.

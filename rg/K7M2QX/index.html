@@ -1,0 +1,45 @@
+<!doctype html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<meta name="robots" content="noindex,nofollow">
+<meta name="theme-color" content="#022449">
+<title>RG Elétrico · Voltec</title>
+<link rel="icon" href="../../app/icone.svg" type="image/svg+xml">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin><link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Montserrat:wght@400;500;600;700;800&display=swap">
+<link rel="stylesheet" href="../../app/app.css">
+</head>
+<body>
+<div id="app">
+  <header class="topbar">
+    <button class="tb-back" id="tb-back" hidden aria-label="Voltar"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.8" stroke-linecap="round" stroke-linejoin="round"><path d="M15 5l-7 7 7 7"/></svg>Voltar</button>
+    <div class="tb-brand" id="tb-brand"><svg viewBox="262 342 500 430" aria-hidden="true"><path d="M 650,466 L 506,696 Q 471.5,751 438,696 L 296,462 Q 272,423 312,423 L 372,423 Q 385,423 393,437 L 497,616" fill="none" stroke="#FFFFFF" stroke-width="30" stroke-linecap="round" stroke-linejoin="round"/><path d="M 493,519 L 546,424 Q 557,405 579,405 L 705,400" fill="none" stroke="#FDB50B" stroke-width="28" stroke-linecap="round" stroke-linejoin="round"/><circle cx="713" cy="397" r="38" fill="#FDB50B"/></svg></div>
+    <div class="tb-title"><small id="tb-sub">Voltec · RG Elétrico</small><b id="tb-title">Início</b></div>
+    <button class="tb-font" id="tb-font" aria-pressed="false" aria-label="Aumentar o texto">A+</button>
+  </header>
+
+  <main class="view fill" id="view"></main>
+
+  <nav class="nav" aria-label="Menu principal">
+    <button data-tab="inicio"><svg width="26" height="26" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linejoin="round"><path d="M3 11 12 4l9 7"/><path d="M5 10v10h14V10"/></svg>Início</button>
+    <button data-tab="disjuntores"><svg width="26" height="26" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linejoin="round"><rect x="3" y="3" width="18" height="18" rx="2"/><path d="M7 8v3M10.5 8v3M14 8v3M17 8v3M7 15v3M10.5 15v3M14 15v3"/></svg>Disjuntores</button>
+    <button data-tab="casa3d"><svg width="26" height="26" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linejoin="round"><path d="M12 2 3 7v10l9 5 9-5V7z"/><path d="M3 7l9 5 9-5M12 12v10"/></svg>Casa 3D</button>
+    <button data-tab="ajuda"><svg width="26" height="26" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linejoin="round"><path d="M4 20l1.3-4A8 8 0 1 1 8 18.7z"/></svg>Ajuda</button>
+  </nav>
+</div>
+
+<div id="v3-holder" hidden><div class="v3" id="v3"><div class="v-tag" id="v-tag" hidden></div><div class="v-info" id="v-info" hidden></div></div></div>
+
+<script src="../../app/vendor/three.min.js"></script>
+<script src="../../app/vendor/OrbitControls.js"></script>
+<script src="../../app/vendor/GLTFLoader.js"></script>
+<script src="dados.js"></script>
+<script src="../../app/override.js"></script>
+<script src="../../app/quadro.js"></script>
+<script src="../../app/parede3d.js"></script>
+<script src="../../app/app.js"></script>
+<script src="../../app/equipe.js"></script>
+<script>bootRG();</script>
+</body>
+</html>
